@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dunasmina dorm page for the Twisted Wonderland fan site."
+    />
+    <title>Dunasmina — Twisted Wonderland</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lobster&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../common/characters.css" />
+    <link rel="stylesheet" href="../style/dunasmina.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <main id="main">
+      <section class="section dorm-page-hero">
+        <div class="section-inner dorm-page-layout">
+          <div class="dorm-page-showcase">
+            <div class="dorm-page-heading">
+              <h1 class="section-title">Dunasmina</h1>
+              <p class="section-lead">
+                Twisted from <em>Aladdin</em>
+              </p>
+            </div>
+            <div class="dorm-page-media">
+              <img
+                src="../images/dunasmina/dunasmina-logo.png"
+                alt=""
+                decoding="async"
+              />
+            </div>
+          </div>
+          <div class="dorm-page-content">
+            <p class="section-intro">
+              Dunesmina is a dormitory of Royal Sword Academy inspired by the
+              adventurous spirit, freedom, and determination of Aladdin. Known
+              for its warm desert aesthetic, luxurious palace-inspired
+              architecture, and vibrant atmosphere, the dormitory values
+              honesty, perseverance, and the courage to pursue one’s own path.
+              Its students are encouraged to remain optimistic and resourceful
+              even in difficult situations, reflecting the ambition and
+              resilience associated with the desert kingdom.
+            </p>
+            <div class="dorm-page-actions">
+              <a class="btn btn-ghost" href="../home.html#dorms">Back to home</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section characters-section" id="characters">
+        <div class="section-inner">
+          <h2 class="section-title">Characters</h2>
+          <div data-character-list></div>
+          <script type="application/json" id="character-data">
+            [
+              {
+                "name": "Minajael Tealrajah",
+                "role": "Dunasmina Student",
+                "images": [
+                  {
+                    "src": "../images/dunasmina/minajael.jpeg",
+                    "label": "Show Minajael image"
+                  },
+                  {
+                    "src": "../images/dunasmina/minajael2.jpeg",
+                    "label": "Show Minajael alternate image"
+                  }
+                ],
+                "paragraphs": [
+                  "Minajael Tealrajah is a student from Dunesmina dormitory at Royal Sword Academy. Inspired by Aladdin from Aladdin, Minajael is known for his adventurous personality, curiosity, and strong sense of independence.",
+                  "Although he often appears carefree and mischievous, he is quick-thinking, adaptable, and able to remain optimistic even in difficult situations. Minajael is also the cousin of Kalim Al-Asim, sharing a similar warm and energetic nature, though he tends to be more grounded and resourceful in the way he approaches problems.",
+                  "His friendly attitude and love for adventure allow him to connect easily with the people around him."
+                ]
+              }
+            ]
+          </script>
+        </div>
+      </section>
+    </main>
+
+    <script src="../script.js"></script>
+    <script src="../common/characters.js"></script>
+  </body>
+</html>

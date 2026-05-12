@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Scarabia dorm page for the Twisted Wonderland fan site."
+    />
+    <title>Scarabia — Twisted Wonderland</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lobster&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../common/characters.css" />
+    <link rel="stylesheet" href="../common/songs.css" />
+    <link rel="stylesheet" href="../style/scarabia.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <main id="main">
+      <section class="section dorm-page-hero">
+        <div class="section-inner dorm-page-layout">
+          <div class="dorm-page-showcase">
+            <div class="dorm-page-heading">
+              <h1 class="section-title">Scarabia</h1>
+              <p class="section-lead">
+                Twisted from <em>Aladdin</em>
+              </p>
+            </div>
+            <div class="dorm-page-media">
+              <img
+                src="../images/scarabia/scarabia-logo.jpeg"
+                alt=""
+                decoding="async"
+              />
+            </div>
+          </div>
+          <div class="dorm-page-content">
+            <p class="section-intro">
+              Inspired by the vibrant world of Aladdin, Scarabia is a dormitory
+              known for its lively atmosphere, strong sense of community, and
+              celebratory spirit. Its students value hospitality, passion, and
+              cooperation, often gathering for large feasts and festivities
+              beneath the warm desert sun. Beneath the dormitory’s cheerful and
+              welcoming environment, however, lies a deep connection to
+              ambition, loyalty, and the emotional struggles hidden behind
+              expectations and social status. With its rich red-and-gold
+              aesthetic and palace-inspired design, Scarabia reflects both the
+              beauty and intensity of the desert.
+            </p>
+            <div class="dorm-page-actions">
+              <a class="btn btn-ghost" href="../home.html#dorms">Back to home</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section characters-section" id="characters">
+        <div class="section-inner">
+          <h2 class="section-title">Characters</h2>
+          <div data-character-list></div>
+          <script type="application/json" id="character-data">
+            [
+              {
+                "name": "Kalim Al-Asim",
+                "role": "Housewarden of Scarabia",
+                "images": [
+                  {
+                    "src": "../images/scarabia/kalim-uniform-dorm.jpeg",
+                    "label": "Show Kalim dorm uniform"
+                  },
+                  {
+                    "src": "../images/scarabia/kalim.jpeg",
+                    "label": "Show Kalim image"
+                  },
+                  {
+                    "src": "../images/scarabia/kalim2.jpeg",
+                    "label": "Show Kalim alternate image"
+                  },
+                  {
+                    "src": "../images/scarabia/kalim-toga.jpeg",
+                    "label": "Show Kalim ceremonial robes"
+                  }
+                ],
+                "paragraphs": [
+                  "Kalim Al-Asim is the cheerful and optimistic housewarden of Scarabia. Born into a wealthy family, Kalim was raised surrounded by luxury and protection, which contributed to his trusting and carefree personality.",
+                  "He genuinely cares about the happiness of others and often goes out of his way to include everyone in celebrations and gatherings. Despite his kindness and energetic nature, Kalim can sometimes be unaware of the struggles faced by the people around him."
+                ],
+                "uniqueMagic": {
+                  "name": "Oasis Maker",
+                  "text": "allows him to create large amounts of water in dry environments, reflecting his warm and generous spirit."
+                }
+              },
+              {
+                "name": "Jamil Viper",
+                "role": "Vice Housewarden of Scarabia",
+                "images": [
+                  {
+                    "src": "../images/scarabia/jamil-uniform-dorm.jpeg",
+                    "label": "Show Jamil dorm uniform"
+                  },
+                  {
+                    "src": "../images/scarabia/jamil.jpeg",
+                    "label": "Show Jamil image"
+                  },
+                  {
+                    "src": "../images/scarabia/jamil2.jpeg",
+                    "label": "Show Jamil alternate image"
+                  },
+                  {
+                    "src": "../images/scarabia/jamil-overblot.jpeg",
+                    "label": "Show Jamil overblot"
+                  }
+                ],
+                "paragraphs": [
+                  "Jamil Viper is the intelligent and highly capable vice housewarden of Scarabia. Having spent most of his life serving the Al-Asim family, Jamil learned to hide his true talents and suppress his personal ambitions in order to remain in Kalim’s shadow.",
+                  "Calm, responsible, and exceptionally skilled, he often handles the duties and problems that others overlook. Beneath his composed exterior, however, Jamil carries years of frustration and resentment caused by the expectations placed upon him."
+                ],
+                "uniqueMagic": {
+                  "name": "Snake Whisper",
+                  "text": "allows him to hypnotize and control others with his voice, symbolizing both his hidden power and desire for freedom."
+                },
+                "overblotSong": "Snake and Blink"
+              }
+            ]
+          </script>
+        </div>
+      </section>
+
+      <section class="section songs-section" id="songs">
+        <div class="section-inner">
+          <h2 class="section-title">Songs</h2>
+          <div class="songs-list" data-song-list></div>
+          <script type="application/json" id="song-data">
+          [
+            {
+              "title": "Far Out",
+              "type": "Group Song",
+              "singers": [
+                "All Scarabia"
+              ],
+              "youtubeUrl": "https://www.youtube.com/watch?v=PkhgLV36Gos",
+              "video": "../video/scarabia/far_out.mov"
+            },
+            {
+              "title": "Snake and Blink",
+              "type": "Solo Song",
+              "singers": [
+                "Jamil Viper"
+              ],
+              "youtubeUrl": "https://www.youtube.com/watch?v=HQ-ZOq18YRU",
+              "video": "../video/scarabia/jamil_Snake_and_Blink.mov"
+            }
+          ]
+          </script>
+        </div>
+      </section>
+    </main>
+
+    <script src="../script.js"></script>
+    <script src="../common/characters.js"></script>
+    <script src="../common/songs.js"></script>
+  </body>
+</html>

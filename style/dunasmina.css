@@ -1,0 +1,95 @@
+/* Dunasmina page */
+:root {
+  --dunasmina-blue: #7ddcff;
+  --dunasmina-blue-dark: #0b4262;
+  --dunasmina-blue-light: #c7f2ff;
+  --character-card-shadow: rgba(4, 26, 44, 0.38);
+  --character-media-bg: rgba(4, 26, 44, 0.32);
+  --carousel-control-bg: rgba(4, 26, 44, 0.48);
+  --carousel-control-bg-hover: rgba(4, 26, 44, 0.75);
+  --unique-magic-bg: rgba(2, 5, 8, 0.28);
+}
+
+.dorm-page-hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(rgba(11, 66, 98, 0.36), rgba(4, 26, 44, 0.68)),
+    url("../images/dunasmina/background-dunasmina.jpeg") center / cover no-repeat,
+    radial-gradient(ellipse 70% 45% at 20% 30%, rgba(199, 242, 255, 0.46), transparent 52%),
+    linear-gradient(
+      180deg,
+      var(--dunasmina-blue-dark) 0%,
+      var(--dunasmina-blue) 48%,
+      #041a2c 100%
+    );
+}
+
+.dorm-page-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+  max-width: 1100px;
+}
+
+.dorm-page-showcase {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.dorm-page-heading {
+  text-align: center;
+}
+
+.dorm-page-heading .section-title {
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.dorm-page-heading .section-lead {
+  margin-bottom: 0;
+  color: var(--text);
+}
+
+.dorm-page-media {
+  display: grid;
+  place-items: center;
+  min-height: clamp(22rem, 42vw, 34rem);
+  padding: clamp(1rem, 3vw, 2rem);
+  overflow: hidden;
+  background: rgba(220, 250, 255, 0.18);
+  border: 1px solid rgba(199, 242, 255, 0.5);
+  border-radius: var(--radius);
+  box-shadow:
+    0 28px 60px rgba(4, 26, 44, 0.46),
+    0 0 36px rgba(125, 220, 255, 0.38);
+}
+
+.dorm-page-media img {
+  display: block;
+  width: 100%;
+  max-height: clamp(20rem, 38vw, 31rem);
+  object-fit: contain;
+}
+
+.dorm-page-content .section-intro {
+  color: var(--text);
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  line-height: 1.75;
+}
+
+.characters-section {
+  background: #0b4262;
+}
+
+@media (max-width: 760px) {
+  .dorm-page-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .dorm-page-media {
+    min-height: 18rem;
+  }
+}

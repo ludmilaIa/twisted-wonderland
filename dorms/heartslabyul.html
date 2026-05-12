@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Heartslabyul dorm page for the Twisted Wonderland fan site."
+    />
+    <title>Heartslabyul — Twisted Wonderland</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lobster&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../common/characters.css" />
+    <link rel="stylesheet" href="../common/songs.css" />
+    <link rel="stylesheet" href="../style/heartslabyul.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <main id="main">
+      <section class="section dorm-page-hero">
+        <div class="section-inner dorm-page-layout">
+          <div class="dorm-page-showcase">
+            <div class="dorm-page-heading">
+              <h1 class="section-title">Heartslabyul</h1>
+              <p class="section-lead">
+                Twisted from <em>Alice in Wonderland</em>
+              </p>
+            </div>
+            <div class="dorm-page-media">
+              <img
+                src="../images/heartslabyul/heartslabyul-logo.jpeg"
+                alt=""
+                decoding="async"
+              />
+            </div>
+          </div>
+          <div class="dorm-page-content">
+            <p class="section-intro">
+              Inspired by the Queen of Hearts from Alice's Adventures in
+              Wonderland, Heartslabyul is a dormitory built upon strict rules,
+              discipline, and tradition. Its students are expected to follow
+              the Queen’s laws without question, valuing order and proper
+              conduct above all else. Known for its elegant red-and-black
+              aesthetic, elaborate tea parties, and rose-filled gardens, the
+              dormitory combines a refined atmosphere with an intense devotion
+              to structure and authority.
+            </p>
+            <div class="dorm-page-actions">
+              <a class="btn btn-ghost" href="../home.html#dorms">Back to home</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section characters-section" id="characters">
+        <div class="section-inner">
+          <h2 class="section-title">Characters</h2>
+          <div data-character-list></div>
+          <script type="application/json" id="character-data">
+            [
+              {
+                "name": "Riddle Rosehearts",
+                "role": "Housewarden of Heartslabyul",
+                "images": [
+                  {
+                    "src": "../images/heartslabyul/riddle-house-uniform.jpeg",
+                    "label": "Show Riddle house uniform"
+                  },
+                  {
+                    "src": "../images/heartslabyul/riddle-uniform.jpeg",
+                    "label": "Show Riddle school uniform"
+                  },
+                  {
+                    "src": "../images/heartslabyul/riddle-toga.jpeg",
+                    "label": "Show Riddle ceremonial robes"
+                  },
+                  {
+                    "src": "../images/heartslabyul/riddle-overblot.jpeg",
+                    "label": "Show Riddle overblot"
+                  }
+                ],
+                "paragraphs": [
+                  "Riddle Rosehearts is the strict and highly disciplined housewarden of Heartslabyul. Raised under harsh expectations, he values rules and perfection above everything else, enforcing the Queen of Hearts’ laws with absolute authority.",
+                  "Despite his intimidating presence and short temper, Riddle is incredibly intelligent, hardworking, and deeply cares about maintaining order within the dormitory. Beneath his composed exterior, however, lies a student struggling with pressure, control, and the desire for freedom."
+                ],
+                "uniqueMagic": {
+                  "name": "Off With Your Head",
+                  "text": "allows him to seal another person’s magic, preventing them from using it entirely — a powerful ability that reflects both his authority and his desire to keep others under control."
+                },
+                "overblotSong": "Red Heart Rage"
+              },
+              {
+                "name": "Trey Clover",
+                "role": "Vice Housewarden of Heartslabyul",
+                "images": [
+                  {
+                    "src": "../images/heartslabyul/trey-uniform-dorm.jpeg",
+                    "label": "Show Trey dorm uniform"
+                  },
+                  {
+                    "src": "../images/heartslabyul/trey-uniform.jpeg",
+                    "label": "Show Trey school uniform"
+                  },
+                  {
+                    "src": "../images/heartslabyul/trey-laboratory.jpeg",
+                    "label": "Show Trey laboratory wear"
+                  },
+                  {
+                    "src": "../images/heartslabyul/trey.jpeg",
+                    "label": "Show Trey image"
+                  }
+                ],
+                "paragraphs": [
+                  "Trey Clover is a calm and dependable upperclassman who serves as Heartslabyul’s vice housewarden. Known for his maturity and practical mindset, he often acts as the mediator who keeps the dormitory functioning smoothly.",
+                  "Trey cares deeply for the people around him and tends to support others quietly rather than seeking attention himself."
+                ],
+                "uniqueMagic": {
+                  "name": "Doodle Suit",
+                  "text": "allows him to overwrite the appearance of objects by drawing over them, showcasing both his creativity and precision."
+                }
+              },
+              {
+                "name": "Ace Trappola",
+                "role": "First-year Heartslabyul Student",
+                "images": [
+                  {
+                    "src": "../images/heartslabyul/ace-uniform-dorm.jpeg",
+                    "label": "Show Ace dorm uniform"
+                  },
+                  {
+                    "src": "../images/heartslabyul/ace-uniform.jpeg",
+                    "label": "Show Ace school uniform"
+                  },
+                  {
+                    "src": "../images/heartslabyul/ace.jpeg",
+                    "label": "Show Ace image"
+                  },
+                  {
+                    "src": "../images/heartslabyul/ace2.jpeg",
+                    "label": "Show Ace alternate image"
+                  }
+                ],
+                "paragraphs": [
+                  "Ace Trappola is a first-year student in Heartslabyul known for his playful attitude, sharp tongue, and mischievous personality. Although he often acts carefree and rebellious, Ace is surprisingly clever and adapts quickly to difficult situations.",
+                  "He dislikes unnecessary rules and tends to challenge authority, yet he remains loyal to his friends when it truly matters. His unpredictable nature and talent for improvisation often show during battles."
+                ],
+                "uniqueMagic": {
+                  "name": "",
+                  "text": "No unique magic has been officially revealed yet in the story."
+                }
+              },
+              {
+                "name": "Deuce Spade",
+                "role": "First-year Heartslabyul Student",
+                "images": [
+                  {
+                    "src": "../images/heartslabyul/deuce-uniform-dorm.jpeg",
+                    "label": "Show Deuce dorm uniform"
+                  },
+                  {
+                    "src": "../images/heartslabyul/deuce.jpeg",
+                    "label": "Show Deuce image"
+                  },
+                  {
+                    "src": "../images/heartslabyul/deuce-chef.jpeg",
+                    "label": "Show Deuce chef image"
+                  },
+                  {
+                    "src": "../images/heartslabyul/deuce2.jpeg",
+                    "label": "Show Deuce alternate image"
+                  }
+                ],
+                "paragraphs": [
+                  "Deuce Spade is a determined first-year student who strives to become an honor student after leaving behind his delinquent past. While he can be impulsive and quick to anger, Deuce works incredibly hard to prove himself and often approaches challenges with sincerity and dedication.",
+                  "His sense of justice and strong loyalty make him a dependable friend despite his occasional recklessness."
+                ],
+                "uniqueMagic": {
+                  "name": "Double Down",
+                  "text": "allows him to reflect magic back at his opponent, turning their own attacks against them."
+                }
+              },
+              {
+                "name": "Cater Diamond",
+                "role": "Heartslabyul Student",
+                "images": [
+                  {
+                    "src": "../images/heartslabyul/cater-uniform-dorm.jpeg",
+                    "label": "Show Cater dorm uniform"
+                  },
+                  {
+                    "src": "../images/heartslabyul/cater.jpeg",
+                    "label": "Show Cater image"
+                  },
+                  {
+                    "src": "../images/heartslabyul/cater2.jpeg",
+                    "label": "Show Cater alternate image"
+                  },
+                  {
+                    "src": "../images/heartslabyul/cater3.jpeg",
+                    "label": "Show Cater third image"
+                  }
+                ],
+                "paragraphs": [
+                  "Cater Diamond is an energetic and sociable student who loves trends, social media, and taking selfies. Beneath his cheerful and easygoing personality, however, Cater is highly perceptive and often hides his true emotions behind a playful facade.",
+                  "He is skilled at adapting to different situations and maintaining harmony within the dormitory."
+                ],
+                "uniqueMagic": {
+                  "name": "Split Card",
+                  "text": "allows him to create duplicates of himself, perfectly reflecting his flexible and multifaceted personality."
+                }
+              }
+            ]
+          </script>
+        </div>
+      </section>
+
+      <section class="section songs-section" id="songs">
+        <div class="section-inner">
+          <h2 class="section-title">Songs</h2>
+          <div class="songs-list" data-song-list></div>
+          <script type="application/json" id="song-data">
+          [
+            {
+              "title": "Obedience",
+              "type": "Group Song",
+              "singers": [
+                "All Heartslabyul"
+              ],
+              "youtubeUrl": "https://www.youtube.com/watch?v=t1_oRkti4uM&list=RDt1_oRkti4uM&start_radio=1",
+              "video": "../video/heartlabyul/Obedience.mov"
+            },
+            {
+              "title": "Red Heart Rage",
+              "type": "Solo Song",
+              "singers": [
+                "Riddle Rosehearts"
+              ],
+              "youtubeUrl": "https://www.youtube.com/watch?v=zjzCRGsL1y0",
+              "video": "../video/heartlabyul/riddle_red_heart_rage.mov"
+            }
+          ]
+          </script>
+        </div>
+      </section>
+    </main>
+
+    <script src="../script.js"></script>
+    <script src="../common/characters.js"></script>
+    <script src="../common/songs.js"></script>
+  </body>
+</html>

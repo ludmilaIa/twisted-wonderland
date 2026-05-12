@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ignihyde dorm page for the Twisted Wonderland fan site."
+    />
+    <title>Ignihyde — Twisted Wonderland</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lobster&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../common/characters.css" />
+    <link rel="stylesheet" href="../common/songs.css" />
+    <link rel="stylesheet" href="../style/ignihyde.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <main id="main">
+      <section class="section dorm-page-hero">
+        <div class="section-inner dorm-page-layout">
+          <div class="dorm-page-showcase">
+            <div class="dorm-page-heading">
+              <h1 class="section-title">Ignihyde</h1>
+              <p class="section-lead">
+                Twisted from <em>Hercules</em>
+              </p>
+            </div>
+            <div class="dorm-page-media">
+              <img
+                src="../images/ignihyde/ignihyde-logo.jpeg"
+                alt=""
+                decoding="async"
+              />
+            </div>
+          </div>
+          <div class="dorm-page-content">
+            <p class="section-intro">
+              Inspired by the underworld of Hercules, Ignihyde is a dormitory
+              known for its advanced technology, isolation, and intellectual
+              brilliance. Its students tend to prefer virtual spaces over social
+              interaction, dedicating themselves to programming, engineering,
+              and magical research. With its dark futuristic aesthetic and blue
+              flames illuminating the dormitory, Ignihyde reflects both
+              innovation and emotional distance. Beneath its cold and digital
+              atmosphere lies a deep connection to loneliness, grief, and the
+              fear of human connection, making it one of the most emotionally
+              complex dormitories at Night Raven College.
+            </p>
+            <div class="dorm-page-actions">
+              <a class="btn btn-ghost" href="../home.html#dorms">Back to home</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section characters-section" id="characters">
+        <div class="section-inner">
+          <h2 class="section-title">Characters</h2>
+          <div data-character-list></div>
+          <script type="application/json" id="character-data">
+            [
+              {
+                "name": "Idia Shroud",
+                "role": "Housewarden of Ignihyde",
+                "images": [
+                  {
+                    "src": "../images/ignihyde/idia-uniform-dorm.jpeg",
+                    "label": "Show Idia dorm uniform"
+                  },
+                  {
+                    "src": "../images/ignihyde/idia.jpeg",
+                    "label": "Show Idia image"
+                  },
+                  {
+                    "src": "../images/ignihyde/idia2.jpeg",
+                    "label": "Show Idia alternate image"
+                  },
+                  {
+                    "src": "../images/ignihyde/idia-overblot.jpeg",
+                    "label": "Show Idia overblot"
+                  }
+                ],
+                "paragraphs": [
+                  "Idia Shroud is the reclusive and highly intelligent housewarden of Ignihyde. A technological genius with exceptional programming and engineering skills, Idia spends most of his time isolated in his room, avoiding social interaction whenever possible.",
+                  "He often expresses himself through gaming references and sarcasm, using humor to hide his anxiety and emotional struggles. Although he appears cynical and detached, Idia carries deep feelings of guilt and loneliness connected to his past. His blue flaming hair changes intensity based on his emotions, reflecting the turmoil he constantly keeps hidden."
+                ],
+                "uniqueMagic": {
+                  "name": "Gate to Underworld",
+                  "text": "allows him to summon and manipulate dark flames connected to the underworld, showcasing both his immense magical power and the sorrow he carries within himself."
+                },
+                "overblotSong": "GGWP"
+              },
+              {
+                "name": "Ortho Shroud",
+                "role": "Ignihyde Student",
+                "images": [
+                  {
+                    "src": "../images/ignihyde/ortho-uniform-dorm.jpeg",
+                    "label": "Show Ortho dorm uniform"
+                  },
+                  {
+                    "src": "../images/ignihyde/ortho.jpeg",
+                    "label": "Show Ortho image"
+                  },
+                  {
+                    "src": "../images/ignihyde/ortho3.jpeg",
+                    "label": "Show Ortho alternate image"
+                  },
+                  {
+                    "src": "../images/ignihyde/ortho4.jpeg",
+                    "label": "Show Ortho fourth image"
+                  }
+                ],
+                "paragraphs": [
+                  "Ortho Shroud is Idia’s cheerful and supportive younger brother, created as an advanced humanoid robot with extraordinary technological abilities. Unlike Idia, Ortho is sociable, energetic, and genuinely curious about the world around him, often encouraging his brother to connect with others.",
+                  "Despite his innocent and optimistic personality, Ortho possesses powerful combat functions and advanced analytical systems that make him incredibly capable in dangerous situations. Beneath his bright demeanor, however, lies a complicated existence shaped by loss, memory, and Idia’s desire to protect what remains most precious to him."
+                ]
+              }
+            ]
+          </script>
+        </div>
+      </section>
+
+      <section class="section songs-section" id="songs">
+        <div class="section-inner">
+          <h2 class="section-title">Songs</h2>
+          <div class="songs-list" data-song-list></div>
+          <script type="application/json" id="song-data">
+          [
+            {
+              "title": "Unrivaled Aeons",
+              "type": "Group Song",
+              "singers": [
+                "All Ignihyde"
+              ],
+              "youtubeUrl": "https://www.youtube.com/watch?v=3bnamqLhNyI",
+              "video": "../video/ignihyde/unrivaled_aeons.mov"
+            },
+            {
+              "title": "GGWP",
+              "type": "Solo Song",
+              "singers": [
+                "Idia Shroud"
+              ],
+              "youtubeUrl": "https://www.youtube.com/watch?v=oDxtjbj4yCs",
+              "video": "../video/ignihyde/idia_GGWP.mov"
+            }
+          ]
+          </script>
+        </div>
+      </section>
+    </main>
+
+    <script src="../script.js"></script>
+    <script src="../common/characters.js"></script>
+    <script src="../common/songs.js"></script>
+  </body>
+</html>

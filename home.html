@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A fan tribute to Disney Twisted-Wonderland — Night Raven College, dorms, and the world beyond the mirror."
+    />
+    <title>Twisted Wonderland — Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lobster&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a class="logo" href="home.html#top">Twisted Wonderland</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="visually-hidden">Menu</span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#world">World</a></li>
+            <li><a href="#dorms">Dorms</a></li>
+            <li><a href="#game">Game</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-backdrop" aria-hidden="true">
+          <img
+            class="hero-banner-image"
+            src="images/home/t-wonderland-home.jpeg"
+            alt=""
+            decoding="async"
+          />
+          <div class="hero-banner-overlay"></div>
+        </div>
+        <div class="hero-inner">
+          <div class="hero-banner-text">
+            <p class="hero-subtitle">Disney</p>
+            <h1 id="hero-title" class="hero-title">Twisted Wonderland</h1>
+          </div>
+          <div class="hero-content">
+            <p class="hero-tagline">
+              A magic mirror, a school for mages, and a cast of students who
+              carry fairy tales in their blood—twisted into something new.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#world">Explore the world</a>
+              <a class="btn btn-ghost" href="#dorms">Meet the dorms</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="world" class="section section-world">
+        <div class="section-inner">
+          <h2 class="section-title">World</h2>
+          <p class="section-lead">
+            Perhaps there is more to &ldquo;villains&rdquo; than the stories
+            let on.
+          </p>
+          <div class="prose">
+            <p>
+              Pulled through a looking glass into a realm unlike your own, you
+              find yourself at a renowned academy of the arcane. With no path
+              home in sight, you accept shelter from the enigmatic headmage and
+              begin to piece together the rules of this world.
+            </p>
+            <p>
+              The student body is brilliant, proud, and quick to clash—rivalry
+              and spectacle are everyday affairs. Working alongside them might be
+              your only chance to unravel the mirror&rsquo;s mystery and return
+              to where you belong—or to discover what truly lies in the hearts
+              behind the masks.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="dorms" class="section section-dorms">
+        <div class="section-inner">
+          <h2 class="section-title">Night Raven College</h2>
+          <p class="section-lead dorm-subtitle">
+            Dorms
+          </p>
+          <p class="section-intro">
+            Each house draws its legend from a classic tale—reimagined.
+          </p>
+          <ul class="dorm-grid" role="list">
+            <li class="dorm-card" data-dorm="heartslabyul">
+              <a class="dorm-card-link" href="dorms/heartslabyul.html">
+                <div class="dorm-card-media">
+                  <img
+                    src="images/heartslabyul/heartslabyul-logo.jpeg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="dorm-card-body">
+                  <h3 class="dorm-name">Heartslabyul</h3>
+                  <p class="dorm-twisted">Twisted from <em>Alice in Wonderland</em></p>
+                </div>
+              </a>
+            </li>
+            <li class="dorm-card" data-dorm="savanaclaw">
+              <a class="dorm-card-link" href="dorms/savanaclaw.html">
+                <div class="dorm-card-media">
+                  <img
+                    src="images/savanaclaw/savanaclaw-logo.jpeg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="dorm-card-body">
+                  <h3 class="dorm-name">Savanaclaw</h3>
+                  <p class="dorm-twisted">Twisted from <em>The Lion King</em></p>
+                </div>
+              </a>
+            </li>
+            <li class="dorm-card" data-dorm="octavinelle">
+              <a class="dorm-card-link" href="dorms/octavinelle.html">
+                <div class="dorm-card-media">
+                  <img
+                    src="images/octavinelle/octavinelle.jpeg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="dorm-card-body">
+                  <h3 class="dorm-name">Octavinelle</h3>
+                  <p class="dorm-twisted">
+                    Twisted from <em>The Little Mermaid</em>
+                  </p>
+                </div>
+              </a>
+            </li>
+            <li class="dorm-card" data-dorm="scarabia">
+              <a class="dorm-card-link" href="dorms/scarabia.html">
+                <div class="dorm-card-media">
+                  <img
+                    src="images/scarabia/scarabia-logo.jpeg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="dorm-card-body">
+                  <h3 class="dorm-name">Scarabia</h3>
+                  <p class="dorm-twisted">Twisted from <em>Aladdin</em></p>
+                </div>
+              </a>
+            </li>
+            <li class="dorm-card" data-dorm="pomefiore">
+              <a class="dorm-card-link" href="dorms/pomefiore.html">
+                <div class="dorm-card-media">
+                  <img
+                    src="images/pomefiore/pomefiore-logo.jpeg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="dorm-card-body">
+                  <h3 class="dorm-name">Pomefiore</h3>
+                  <p class="dorm-twisted">
+                    Twisted from <em>Snow White and the Seven Dwarfs</em>
+                  </p>
+                </div>
+              </a>
+            </li>
+            <li class="dorm-card" data-dorm="ignihyde">
+              <a class="dorm-card-link" href="dorms/ignihyde.html">
+                <div class="dorm-card-media">
+                  <img
+                    src="images/ignihyde/ignihyde-logo.jpeg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="dorm-card-body">
+                  <h3 class="dorm-name">Ignihyde</h3>
+                  <p class="dorm-twisted">Twisted from <em>Hercules</em></p>
+                </div>
+              </a>
+            </li>
+            <li class="dorm-card" data-dorm="diasomnia">
+              <a class="dorm-card-link" href="dorms/diasomnia.html">
+                <div class="dorm-card-media">
+                  <img
+                    src="images/diasomnia/diasomnia-logo.jpeg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="dorm-card-body">
+                  <h3 class="dorm-name">Diasomnia</h3>
+                  <p class="dorm-twisted">Twisted from <em>Sleeping Beauty</em></p>
+                </div>
+              </a>
+            </li>
+            <li class="dorm-card dorm-card-staff" data-dorm="staff">
+              <a class="dorm-card-link" href="dorms/staff.html">
+                <div class="dorm-card-media">
+                  <img
+                    src="images/staff/nrc-logo.jpeg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="dorm-card-body">
+                  <h3 class="dorm-name">School staff</h3>
+                  <p class="dorm-twisted">The faculty who keep Night Raven running.</p>
+                </div>
+              </a>
+            </li>
+          </ul>
+          <div class="academy-heading">
+            <h2 class="section-title">Royal Sword Academy</h2>
+            <p class="section-lead dorm-subtitle">
+              Dorms
+            </p>
+          </div>
+          <ul class="dorm-grid royal-dorm-grid" role="list">
+            <li class="dorm-card royal-card" data-dorm="marinafinne">
+              <a class="dorm-card-link" href="dorms/marinafinne.html">
+                <div class="dorm-card-media">
+                  <img
+                    src="images/marinafinne/marinafinne-logo.png"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="dorm-card-body">
+                  <h3 class="dorm-name">Marinafinne</h3>
+                  <p class="dorm-twisted">
+                    Twisted from <em>The Little Mermaid</em>
+                  </p>
+                </div>
+              </a>
+            </li>
+            <li class="dorm-card royal-card" data-dorm="dunasmina">
+              <a class="dorm-card-link" href="dorms/dunasmina.html">
+                <div class="dorm-card-media">
+                  <img
+                    src="images/dunasmina/dunasmina-logo.png"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="dorm-card-body">
+                  <h3 class="dorm-name">Dunasmina</h3>
+                  <p class="dorm-twisted">Twisted from <em>Aladdin</em></p>
+                </div>
+              </a>
+            </li>
+            <li class="dorm-card royal-card" data-dorm="coming-soon-1">
+              <div class="dorm-card-media dorm-card-media--placeholder" aria-hidden="true"></div>
+              <div class="dorm-card-body">
+                <h3 class="dorm-name">Coming soon</h3>
+                <p class="dorm-twisted">More dorm information will be added later.</p>
+              </div>
+            </li>
+            <li class="dorm-card royal-card" data-dorm="coming-soon-2">
+              <div class="dorm-card-media dorm-card-media--placeholder" aria-hidden="true"></div>
+              <div class="dorm-card-body">
+                <h3 class="dorm-name">Coming soon</h3>
+                <p class="dorm-twisted">More dorm information will be added later.</p>
+              </div>
+            </li>
+            <li class="dorm-card royal-card" data-dorm="coming-soon-3">
+              <div class="dorm-card-media dorm-card-media--placeholder" aria-hidden="true"></div>
+              <div class="dorm-card-body">
+                <h3 class="dorm-name">Coming soon</h3>
+                <p class="dorm-twisted">More dorm information will be added later.</p>
+              </div>
+            </li>
+            <li class="dorm-card royal-card" data-dorm="coming-soon-4">
+              <div class="dorm-card-media dorm-card-media--placeholder" aria-hidden="true"></div>
+              <div class="dorm-card-body">
+                <h3 class="dorm-name">Coming soon</h3>
+                <p class="dorm-twisted">More dorm information will be added later.</p>
+              </div>
+            </li>
+            <li class="dorm-card royal-card" data-dorm="coming-soon-5">
+              <div class="dorm-card-media dorm-card-media--placeholder" aria-hidden="true"></div>
+              <div class="dorm-card-body">
+                <h3 class="dorm-name">Coming soon</h3>
+                <p class="dorm-twisted">More dorm information will be added later.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="game" class="section section-game">
+        <div class="section-inner game-panel">
+          <h2 class="section-title">About the game</h2>
+          <p class="section-lead">
+            Narrative adventure with rhythm and card battles—free to start on
+            mobile.
+          </p>
+          <dl class="game-facts">
+            <div>
+              <dt>Title</dt>
+              <dd>Disney Twisted-Wonderland</dd>
+            </div>
+            <div>
+              <dt>Genre</dt>
+              <dd>Narrative adventure / JRPG-style storytelling</dd>
+            </div>
+            <div>
+              <dt>Platforms</dt>
+              <dd>iOS &amp; Android</dd>
+            </div>
+          </dl>
+          <p class="game-note">
+            This site is built as its own set of pages—characters, news, and
+            more will be added here over time.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-disclaimer">
+          This page is an independent fan tribute. All rights to
+          <cite>Disney Twisted-Wonderland</cite> belong to Disney; published by
+          Aniplex. Not affiliated with or endorsed by Disney or Aniplex.
+        </p>
+        <p class="footer-links">
+          <a href="home.html#top">Back to top</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
